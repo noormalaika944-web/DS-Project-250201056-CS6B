@@ -1,0 +1,6 @@
+*.exe
+*.o
+course_engine
+__pycache__/
+data/
+courses_export.csv
